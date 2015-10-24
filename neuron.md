@@ -9,8 +9,8 @@ $ pydoc -w neurom
 
 ## Variables
  - `exp`: <built-in function exp>
- - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x1f809c0>>
- - `uniform`: <bound method Random.uniform of <random.Random object at 0x1f809c0>>
+ - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x1c289c0>>
+ - `uniform`: <bound method Random.uniform of <random.Random object at 0x1c289c0>>
 
 ## Functions
 ### def `read_facit(facit_file_name)`
