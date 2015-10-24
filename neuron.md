@@ -9,20 +9,9 @@ Generate pydoc by running :
 
 ## Variables
  - `exp`: <built-in function exp>
- - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x28d4e10>>
- - `uniform`: <bound method Random.uniform of <random.Random object at 0x28d4e10>>
+ - `uniform`: <bound method Random.uniform of <random.Random object at 0x23895e0>>
 
 ## Functions
-### def `read_facit(facit_file_name)`
-Get the answer of a test from a file and store it in a dictionary  
-  
-:param facit_file_name: name of the file containing answer of the training set  
-:return: dictionary storing for each images the answer
-### def `read_images(test_file_name)`
-Create a dictionary to stored images from a given file  
-  
-:param test_file_name: File name which stores the images  
-:return: dictionary image_name -> image
 ### def `sigmoid(t)`
 the sigmoid function is a mathematical function having an "S" shape  
 (sigmoid curve).  
@@ -31,9 +20,6 @@ the sigmoid function is a mathematical function having an "S" shape
 :return: sigmoid( t )
 
 ## Classes
-
-### class `ANN()`
-An Artificial Neuronal Network to recognize faces
 
 ### class `Neuron()`
 Define an Artificial Neuron also called perceptron based on the  
