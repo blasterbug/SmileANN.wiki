@@ -1,4 +1,4 @@
 
 ***
 Copyright 2015, Benjamin Sientzoff  
-Generated with [pydocmd](https://bitbucket.org/fboender/pydocmd)
+Generated with [pydocmd](https://github.com/blasterbug/pydocmd)
