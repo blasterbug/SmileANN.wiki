@@ -1,4 +1,4 @@
- # neuron  
+# neuron  
 Define an Artificial Neuron based on the McCulloch-Pitts (MCP) neuron model.  
   
 Generate pydoc by running :  
@@ -9,21 +9,21 @@ $ pydoc -w neurom
 
  ## Variables
  - `exp`: <built-in function exp>
- - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x2b29b08>>
- - `uniform`: <bound method Random.uniform of <random.Random object at 0x2b29b08>>
+ - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x1b6ba78>>
+ - `uniform`: <bound method Random.uniform of <random.Random object at 0x1b6ba78>>
 
  ## Functions
- ### def `read_facit(facit_file_name)`
+### def `read_facit(facit_file_name)`
 Get the answer of a test from a file and store it in a dictionary  
   
 :param facit_file_name: name of the file containing answer of the training set  
 :return: dictionary storing for each images the answer
- ### def `read_images(test_file_name)`
+### def `read_images(test_file_name)`
 Create a dictionary to stored images from a given file  
   
 :param test_file_name: File name which stores the images  
 :return: dictionary image_name -> image
- ### def `sigmoid(t)`
+### def `sigmoid(t)`
 the sigmoid function is a mathematical function having an "S" shape  
 (sigmoid curve).  
   
