@@ -1,21 +1,20 @@
 # faces  
 A row of Artificial Neural Network (ANN)  
 to recognize smiley faces as follow :  
+  
 - 1: Happy :)  
 - 2: Sad :(  
 - 3: Mischievous >)  
 - 4: Mad >(  
-The files containing images *must* use the given format, the name  
-of the image follow by the pixel grey-scale value for each pixels.  
   
 Generate pydoc by running :  
-$ pydoc -w faces
+`$ pydoc -w faces`
  - __Author__: Benjamin Sientzoff 
  - __Version__: 0.1
  - __License__: GNU GENERAL PUBLIC LICENSE V.2, June 1991
 
 ## Variables
- - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x1c289c0>>
+ - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x28d4e10>>
 
 ## Functions
 ### def `read_facit(facit_file_name)`
