@@ -13,9 +13,6 @@ Generate pydoc by running :
  - __Version__: 0.1
  - __License__: GNU GENERAL PUBLIC LICENSE V.2, June 1991
 
-## Variables
- - `shuffle`: <bound method Random.shuffle of <random.Random object at 0xbf8e40>>
-
 ## Functions
 ### def `read_facit(facit_file_name)`
 Get the answer of a test from a file and store it in a dictionary  
@@ -50,28 +47,3 @@ Train an Artificial Neural Network
 :param training_set: the inputs for the training  
 :param answers: the desired outputs for the training set  
 :param learning_rate: Learning rate for the training (default 0.005)
-
-### class `Neuron()`
-Define an Artificial Neuron also called perceptron based on the  
-McCulloch-Pitts (MCP) neuron model.
-
-### Methods:
-
-#### def `__init__(size)`
-Create a neuron  
-  
-:param size: Size of the inputs i.e. the number of synapses, weights  
-are randomly chosen
-
-#### def `g(inputs)`
-Activation function  
-  
-:param inputs: the inputs to process  
-:return: activation state of the neuron
-
-#### def `learn(inputs, output, learning_rate)`
-Update the synapses weight to learn recognizing patterns  
-  
-:param inputs: the inputs to recognize  
-:param output: the desired output regarding the inputs  
-:param learning_rate: learning rate
