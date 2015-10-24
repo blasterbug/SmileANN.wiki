@@ -14,7 +14,7 @@ Generate pydoc by running :
  - __License__: GNU GENERAL PUBLIC LICENSE V.2, June 1991
 
 ## Variables
- - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x28d4e10>>
+ - `shuffle`: <bound method Random.shuffle of <random.Random object at 0xbf8e40>>
 
 ## Functions
 ### def `read_facit(facit_file_name)`
@@ -32,6 +32,24 @@ Create a dictionary to stored images from a given file
 
 ### class `ANN()`
 An Artificial Neuronal Network to recognize faces
+
+### Methods:
+
+#### def `__init__()`
+
+
+#### def `recognize(faces)`
+Recognize faces  
+  
+:param faces: the test set to be used on the ANN  
+:return: dictionary containing for each faces name the recognized face
+
+#### def `train(training_set, answers, learning_rate=0.005)`
+Train an Artificial Neural Network  
+  
+:param training_set: the inputs for the training  
+:param answers: the desired outputs for the training set  
+:param learning_rate: Learning rate for the training (default 0.005)
 
 ### class `Neuron()`
 Define an Artificial Neuron also called perceptron based on the  
