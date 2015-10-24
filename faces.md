@@ -9,11 +9,13 @@ to recognize smiley faces as follow :
   
 Generate pydoc by running :  
 `$ pydoc -w faces`
+
  - __Author__: Benjamin Sientzoff 
  - __Version__: 0.1
  - __License__: GNU GENERAL PUBLIC LICENSE V.2, June 1991
 
 ## Functions
+
 ### def `read_facit(facit_file_name)`
 Get the answer of a test from a file and store it in a dictionary  
   
@@ -24,23 +26,19 @@ Create a dictionary to stored images from a given file
   
 :param test_file_name: File name which stores the images  
 :return: dictionary image_name -> image
-
 ## Classes
 
 ### class `ANN()`
 An Artificial Neuronal Network to recognize faces
-
 ### Methods:
 
 #### def `__init__()`
-
 
 #### def `recognize(faces)`
 Recognize faces  
   
 :param faces: the test set to be used on the ANN  
 :return: dictionary containing for each faces name the recognized face
-
 #### def `train(training_set, answers, learning_rate=0.005)`
 Train an Artificial Neural Network  
   
