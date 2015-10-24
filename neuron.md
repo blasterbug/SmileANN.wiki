@@ -9,8 +9,8 @@ $ pydoc -w neurom
 
 ## Variables
  - `exp`: <built-in function exp>
- - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x28920b8>>
- - `uniform`: <bound method Random.uniform of <random.Random object at 0x28920b8>>
+ - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x1f809c0>>
+ - `uniform`: <bound method Random.uniform of <random.Random object at 0x1f809c0>>
 
 ## Functions
 ### def `read_facit(facit_file_name)`
@@ -40,3 +40,22 @@ Define an Artificial Neuron also called perceptron based on the
 McCulloch-Pitts (MCP) neuron model.
 
 ### Methods:
+
+#### def `__init__(size)`
+Create a neuron  
+  
+:param size: Size of the inputs i.e. the number of synapses, weights  
+are randomly chosen
+
+#### def `g(inputs)`
+Activation function  
+  
+:param inputs: the inputs to process  
+:return: activation state of the neuron
+
+#### def `learn(inputs, output, learning_rate)`
+Update the synapses weight to learn recognizing patterns  
+  
+:param inputs: the inputs to recognize  
+:param output: the desired output regarding the inputs  
+:param learning_rate: learning rate
