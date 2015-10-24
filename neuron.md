@@ -7,10 +7,6 @@ Generate pydoc by running :
  - __Version__: 0.3b
  - __License__: GNU GENERAL PUBLIC LICENSE V.2, June 1991
 
-## Variables
- - `exp`: <built-in function exp>
- - `uniform`: <bound method Random.uniform of <random.Random object at 0x23895e0>>
-
 ## Functions
 ### def `sigmoid(t)`
 the sigmoid function is a mathematical function having an "S" shape  
