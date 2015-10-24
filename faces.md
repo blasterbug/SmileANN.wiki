@@ -20,7 +20,7 @@ $ pydoc -w faces
 Variables
 ----------
 
-* `shuffle`: <bound method Random.shuffle of <random.Random object at 0x1f62560>>
+* `shuffle`: <bound method Random.shuffle of <random.Random object at 0x2282560>>
 
 Functions
 ----------
@@ -56,7 +56,7 @@ Methods:
 Recognize faces  
   
 :param faces: the test set to be used on the ANN  
-:return: dictionnary containing for each faces name the recognized face
+:return: dictionary containing for each faces name the recognized face
 
 #### def `train(training_set, answers, learning_rate=0.005)`
 

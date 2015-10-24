@@ -14,7 +14,7 @@ Variables
 ----------
 
 * `exp`: <built-in function exp>
-* `uniform`: <bound method Random.uniform of <random.Random object at 0xa91c70>>
+* `uniform`: <bound method Random.uniform of <random.Random object at 0x2343c70>>
 
 Functions
 ----------
