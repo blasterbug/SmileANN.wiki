@@ -1,10 +1,10 @@
 # faces  
 A row of Artificial Neural Network (ANN)  
 to recognize smiley faces as follow :  
-* 1: Happy :)  
-* 2: Sad :(  
-* 3: Mischievous >)  
-* 4: Mad >(  
+- 1: Happy :)  
+- 2: Sad :(  
+- 3: Mischievous >)  
+- 4: Mad >(  
 The files containing images *must* use the given format, the name  
 of the image follow by the pixel grey-scale value for each pixels.  
   
@@ -14,10 +14,10 @@ $ pydoc -w faces
  - __Version__: 0.1
  - __License__: GNU GENERAL PUBLIC LICENSE V.2, June 1991
 
- ## Variables
- - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x1b6ba78>>
+## Variables
+ - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x28920b8>>
 
- ## Functions
+## Functions
 ### def `read_facit(facit_file_name)`
 Get the answer of a test from a file and store it in a dictionary  
   
@@ -29,13 +29,13 @@ Create a dictionary to stored images from a given file
 :param test_file_name: File name which stores the images  
 :return: dictionary image_name -> image
 
- ## Classes
+## Classes
 
- ### class `ANN()`
+### class `ANN()`
 An Artificial Neuronal Network to recognize faces
 
- ### class `Neuron()`
+### class `Neuron()`
 Define an Artificial Neuron also called perceptron based on the  
 McCulloch-Pitts (MCP) neuron model.
 
- ### Methods:
+### Methods:

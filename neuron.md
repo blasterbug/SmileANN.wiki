@@ -7,12 +7,12 @@ $ pydoc -w neurom
  - __Version__: 0.3b
  - __License__: GNU GENERAL PUBLIC LICENSE V.2, June 1991
 
- ## Variables
+## Variables
  - `exp`: <built-in function exp>
- - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x1b6ba78>>
- - `uniform`: <bound method Random.uniform of <random.Random object at 0x1b6ba78>>
+ - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x28920b8>>
+ - `uniform`: <bound method Random.uniform of <random.Random object at 0x28920b8>>
 
- ## Functions
+## Functions
 ### def `read_facit(facit_file_name)`
 Get the answer of a test from a file and store it in a dictionary  
   
@@ -30,13 +30,13 @@ the sigmoid function is a mathematical function having an "S" shape
 :param t: The parameter of the function  
 :return: sigmoid( t )
 
- ## Classes
+## Classes
 
- ### class `ANN()`
+### class `ANN()`
 An Artificial Neuronal Network to recognize faces
 
- ### class `Neuron()`
+### class `Neuron()`
 Define an Artificial Neuron also called perceptron based on the  
 McCulloch-Pitts (MCP) neuron model.
 
- ### Methods:
+### Methods:
