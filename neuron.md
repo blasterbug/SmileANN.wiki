@@ -1,4 +1,3 @@
-
  # neuron  
 Define an Artificial Neuron based on the McCulloch-Pitts (MCP) neuron model.  
   
@@ -10,8 +9,8 @@ $ pydoc -w neurom
 
  ## Variables
  - `exp`: <built-in function exp>
- - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x2199978>>
- - `uniform`: <bound method Random.uniform of <random.Random object at 0x2199978>>
+ - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x2b29b08>>
+ - `uniform`: <bound method Random.uniform of <random.Random object at 0x2b29b08>>
 
  ## Functions
  ### def `read_facit(facit_file_name)`

@@ -1,4 +1,3 @@
-
  # faces  
 A row of Artificial Neural Network (ANN)  
 to recognize smiley faces as follow :  
@@ -16,7 +15,7 @@ $ pydoc -w faces
  - __License__: GNU GENERAL PUBLIC LICENSE V.2, June 1991
 
  ## Variables
- - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x2199978>>
+ - `shuffle`: <bound method Random.shuffle of <random.Random object at 0x2b29b08>>
 
  ## Functions
  ### def `read_facit(facit_file_name)`
