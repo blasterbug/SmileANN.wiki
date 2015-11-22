@@ -1,4 +1,4 @@
 
 ***
 Copyright 2015, Benjamin Sientzoff  
-Generated with [pydocmd](https://github.com/blasterbug/pydocmd)
+Generated with [doc2md.py](https://github.com/blasterbug/doc2md.py/)
